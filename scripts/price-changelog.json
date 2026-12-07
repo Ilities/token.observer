@@ -1,5 +1,169 @@
 [
   {
+    "date": "2026-12-07T05:01:17.795Z",
+    "changes": [
+      {
+        "type": "new",
+        "model": "baidu/ernie-5.5-flash-preview",
+        "newPrice": {
+          "input": 0.28,
+          "output": 1.13,
+          "context": 1024000,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.577Z"
+        },
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "~deepseek/deepseek-pro-latest",
+        "oldPrice": {
+          "input": 0.1307,
+          "output": 4.4,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.524Z"
+        },
+        "newPrice": {
+          "input": 0.3,
+          "output": 4.4,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.577Z"
+        },
+        "inputChange": "+129.53%",
+        "outputChange": "0.00%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "z-ai/glm-5.3-flash",
+        "oldPrice": {
+          "input": 0.225,
+          "output": 0.75,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.525Z"
+        },
+        "newPrice": {
+          "input": 0.0356,
+          "output": 0.0815,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.577Z"
+        },
+        "inputChange": "-84.18%",
+        "outputChange": "-89.13%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "deepseek/deepseek-v4-pro-0813",
+        "oldPrice": {
+          "input": 0.1307,
+          "output": 4.4,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.525Z"
+        },
+        "newPrice": {
+          "input": 0.3,
+          "output": 4.4,
+          "context": 1048576,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.577Z"
+        },
+        "inputChange": "+129.53%",
+        "outputChange": "0.00%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "openai/gpt-5.6-sol",
+        "oldPrice": {
+          "input": 5,
+          "output": 30,
+          "context": 1050000,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.525Z"
+        },
+        "newPrice": {
+          "input": 5.5,
+          "output": 33,
+          "context": 1050000,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.577Z"
+        },
+        "inputChange": "+10.00%",
+        "outputChange": "+10.00%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "qwen/qwen3.6-35b-a3b",
+        "oldPrice": {
+          "input": 0.116,
+          "output": 0.867,
+          "context": 262144,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.525Z"
+        },
+        "newPrice": {
+          "input": 0.12,
+          "output": 0.9,
+          "context": 262144,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.578Z"
+        },
+        "inputChange": "+3.45%",
+        "outputChange": "+3.81%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "qwen/qwen3.5-9b",
+        "oldPrice": {
+          "input": 0.083,
+          "output": 0.122,
+          "context": 262144,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.525Z"
+        },
+        "newPrice": {
+          "input": 0.085,
+          "output": 0.125,
+          "context": 262144,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.578Z"
+        },
+        "inputChange": "+2.41%",
+        "outputChange": "+2.46%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      },
+      {
+        "type": "updated",
+        "model": "deepseek/deepseek-v3.2",
+        "oldPrice": {
+          "input": 0.259,
+          "output": 0.8,
+          "context": 163840,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-06T04:43:52.526Z"
+        },
+        "newPrice": {
+          "input": 0.28,
+          "output": 0.42,
+          "context": 163840,
+          "source": "openRouter",
+          "fetchedAt": "2026-12-07T05:01:17.578Z"
+        },
+        "inputChange": "+8.11%",
+        "outputChange": "-47.50%",
+        "timestamp": "2026-12-07T05:01:17.794Z"
+      }
+    ]
+  },
+  {
     "date": "2026-12-06T04:43:52.724Z",
     "changes": [
       {
@@ -8171,368 +8335,6 @@
         "inputChange": "-1.77%",
         "outputChange": "-1.49%",
         "timestamp": "2026-11-08T03:09:54.170Z"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-07T03:38:00.113Z",
-    "changes": [
-      {
-        "type": "new",
-        "model": "liquid/lfm-3-1.7b",
-        "newPrice": {
-          "input": 0.08,
-          "output": 0.2,
-          "context": 262144,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.819Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "deepseek/deepseek-v4.1-flash-1017",
-        "oldPrice": {
-          "input": 0.3,
-          "output": 1.2,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.15,
-          "output": 0.6,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.819Z"
-        },
-        "inputChange": "-50.00%",
-        "outputChange": "-50.00%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "inclusionai/ling-3.1-flash",
-        "oldPrice": {
-          "input": 0.075,
-          "output": 0.225,
-          "context": 1000000,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.045,
-          "output": 0.135,
-          "context": 1000000,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.819Z"
-        },
-        "inputChange": "-40.00%",
-        "outputChange": "-40.00%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "~deepseek/deepseek-pro-latest",
-        "oldPrice": {
-          "input": 0.0927,
-          "output": 8,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.0999,
-          "output": 8,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "+7.77%",
-        "outputChange": "0.00%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "deepseek/deepseek-v4.1-flash",
-        "oldPrice": {
-          "input": 0.045,
-          "output": 0.5,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.051,
-          "output": 0.567,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "+13.33%",
-        "outputChange": "+13.40%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "~z-ai/glm-flash-latest",
-        "oldPrice": {
-          "input": 0.0335,
-          "output": 0.083,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.0284,
-          "output": 0.0923,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-15.22%",
-        "outputChange": "+11.20%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "z-ai/glm-5.3-flash",
-        "oldPrice": {
-          "input": 0.0335,
-          "output": 0.083,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.745Z"
-        },
-        "newPrice": {
-          "input": 0.0284,
-          "output": 0.0923,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-15.22%",
-        "outputChange": "+11.20%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "qwen/qwen3.8-27b:batch",
-        "newPrice": {
-          "input": 0.16,
-          "output": 2,
-          "context": 262144,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "deepseek/deepseek-v4-pro-0813",
-        "oldPrice": {
-          "input": 0.103,
-          "output": 4.11,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.746Z"
-        },
-        "newPrice": {
-          "input": 0.1165,
-          "output": 4.66,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "+13.11%",
-        "outputChange": "+13.38%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "meta/muse-glimmer-30b:batch",
-        "newPrice": {
-          "input": 0.24,
-          "output": 0.96,
-          "context": 131072,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "deepseek/deepseek-v4-flash-0731:batch",
-        "newPrice": {
-          "input": 0.048,
-          "output": 0.144,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "thinkingmachines/inkling-small:batch",
-        "newPrice": {
-          "input": 0.36,
-          "output": 0.96,
-          "context": 524288,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "minimax/minimax-m3:batch",
-        "newPrice": {
-          "input": 0.224,
-          "output": 0.88,
-          "context": 524288,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "~moonshotai/kimi-latest",
-        "oldPrice": {
-          "input": 0.1824,
-          "output": 9.3388,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.746Z"
-        },
-        "newPrice": {
-          "input": 0.1634,
-          "output": 10.1489,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-10.42%",
-        "outputChange": "+8.67%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "deepseek/deepseek-v4-pro",
-        "oldPrice": {
-          "input": 0.9553,
-          "output": 1.9105,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.746Z"
-        },
-        "newPrice": {
-          "input": 0.9483,
-          "output": 1.8966,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-0.73%",
-        "outputChange": "-0.73%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "google/gemma-4-26b-a4b-it",
-        "oldPrice": {
-          "input": 0.0765,
-          "output": 0.255,
-          "context": 262144,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.746Z"
-        },
-        "newPrice": {
-          "input": 0.0675,
-          "output": 0.225,
-          "context": 262144,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-11.76%",
-        "outputChange": "-11.76%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "nvidia/nemotron-3-super-120b-a12b",
-        "oldPrice": {
-          "input": 0.3,
-          "output": 2.4,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.746Z"
-        },
-        "newPrice": {
-          "input": 0.075,
-          "output": 0.4,
-          "context": 1048576,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "-75.00%",
-        "outputChange": "-83.33%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "minimax/minimax-m2.5",
-        "oldPrice": {
-          "input": 0.27,
-          "output": 0.95,
-          "context": 204800,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.747Z"
-        },
-        "newPrice": {
-          "input": 0.3,
-          "output": 1.2,
-          "context": 204800,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.820Z"
-        },
-        "inputChange": "+11.11%",
-        "outputChange": "+26.32%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "updated",
-        "model": "deepseek/deepseek-chat",
-        "oldPrice": {
-          "input": 0.2574,
-          "output": 1.0287,
-          "context": 163840,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-06T04:01:39.748Z"
-        },
-        "newPrice": {
-          "input": 0.32,
-          "output": 0.89,
-          "context": 163840,
-          "source": "openRouter",
-          "fetchedAt": "2026-11-07T03:37:59.821Z"
-        },
-        "inputChange": "+24.32%",
-        "outputChange": "-13.48%",
-        "timestamp": "2026-11-07T03:38:00.111Z"
-      },
-      {
-        "type": "new",
-        "model": "GLM-5.3",
-        "newPrice": {
-          "input": 2.8,
-          "output": 8.8,
-          "context": 131072,
-          "source": "sambanova",
-          "fetchedAt": "2026-11-07T03:38:00.026Z"
-        },
-        "timestamp": "2026-11-07T03:38:00.111Z"
       }
     ]
   }
